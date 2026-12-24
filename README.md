@@ -13,7 +13,7 @@ Respons sukses memiliki bentuk `{ "meta": {...}, "data": [...] }`. Parameter
 
 ## Menjalankan lokal
 
-Pasang Vercel CLI jika belum ada, lalu dari folder `api-dzikir` jalankan:
+Pasang Vercel CLI jika belum ada, lalu dari root repository jalankan:
 
 ```sh
 vercel dev
@@ -23,6 +23,6 @@ Server lokal biasanya tersedia di `http://localhost:3000`.
 
 ## Deploy ke Vercel
 
-Impor repository ke Vercel dan atur **Root Directory** ke `api-dzikir`.
+Impor repository ke Vercel dan biarkan **Root Directory** di root repository.
 Pilih preset **Other** jika Vercel meminta framework. Vercel akan menemukan
 function di folder `api` dan menyediakan URL `/api/dzikir`.
